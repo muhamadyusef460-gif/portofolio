@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhamad Yusef - Portofolio Staf Administrasi & Front Office</title>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            800: '#102a43',
+                            900: '#0b1d3a',
+                            950: '#071126',
+                        },
+                        denim: {
+                            500: '#2b6cb0',
+                            600: '#2c5282',
+                            700: '#1a365d',
+                            800: '#152c4f',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        /* Custom scrollbar for visual refinement */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f172a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #334155;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #475569;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- NAVBAR -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#hero" class="flex items-center gap-3 group">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-700 to-indigo-500 flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-blue-900/30 group-hover:scale-105 transition-transform">
+                    MY
+                </div>
+                <div class="flex flex-col">
+                    <span class="font-bold text-slate-100 text-lg tracking-tight group-hover:text-blue-400 transition-colors">Muhamad Yusef</span>
+                    <span class="text-xs text-slate-400">Admin & Front Office Specialist</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#about" class="text-slate-300 hover:text-blue-400 transition-colors">Tentang Saya</a>
+                <a href="#experience" class="text-slate-300 hover:text-blue-400 transition-colors">Pengalaman</a>
+                <a href="#skills" class="text-slate-300 hover:text-blue-400 transition-colors">Keahlian</a>
+                <a href="#certifications" class="text-slate-300 hover:text-blue-400 transition-colors">Sertifikasi</a>
+                <a href="#contact" class="px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-all shadow-md shadow-blue-600/20 active:scale-95">
+                    Hubungi Saya
+                </a>
+            </nav>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white p-2 focus:outline-none" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-6 py-6 space-y-4">
+            <a href="#about" class="block text-slate-300 hover:text-blue-400 font-medium py-1">Tentang Saya</a>
+            <a href="#experience" class="block text-slate-300 hover:text-blue-400 font-medium py-1">Pengalaman</a>
+            <a href="#skills" class="block text-slate-300 hover:text-blue-400 font-medium py-1">Keahlian</a>
+            <a href="#certifications" class="block text-slate-300 hover:text-blue-400 font-medium py-1">Sertifikasi</a>
+            <a href="#contact" class="block w-full text-center px-4 py-2.5 rounded-lg bg-blue-600 text-white font-semibold shadow-md">
+                Hubungi Saya
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
+        <!-- Casual background glow effects -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-blue-600/15 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/3 right-10 w-72 h-72 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-blue-950/80 border border-blue-800/50 text-blue-300 text-xs sm:text-sm font-medium">
+                        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                        Siap Bekerja & Berkontribusi
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        Efisien, Teliti, & <br class="hidden sm:inline" />
+                        <span class="bg-gradient-to-r from-blue-400 via-indigo-300 to-sky-400 bg-clip-text text-transparent">
+                            Berorientasi Detail.
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                        Halo! Saya <strong class="text-white font-semibold">Muhamad Yusef</strong>, lulusan Otomatisasi dan Tata Kelola Perkantoran (OTKP). Memiliki keahlian dalam administrasi dokumen, kearsipan digital/fisik, pelayanan tamu (front office), serta pengelolaan kas harian.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#contact" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-semibold transition-all shadow-lg shadow-blue-600/25 flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane text-sm"></i>
+                            Hubungi Saya
+                        </a>
+                        <a href="#experience" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-briefcase text-sm text-blue-400"></i>
+                            Lihat Pengalaman
+                        </a>
+                    </div>
+
+                    <!-- Highlight Badges -->
+                    <div class="pt-6 border-t border-slate-800/80 grid grid-cols-3 gap-4 max-w-lg mx-auto lg:mx-0 text-left">
+                        <div>
+                            <p class="text-2xl font-bold text-white">90<span class="text-blue-400 text-sm">/100</span></p>
+                            <p class="text-xs text-slate-400 font-medium">Nilai PKL Kecamatan</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-white">100%</p>
+                            <p class="text-xs text-slate-400 font-medium">Predikat UJK Kompeten</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-white">85<span class="text-blue-400 text-sm">/100</span></p>
+                            <p class="text-xs text-slate-400 font-medium">Rata-rata Kelulusan</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profile Card / Illustration -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm">
+                        <!-- Card Border Glow -->
+                        <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-3xl blur opacity-30 group-hover:opacity-100 transition duration-1000"></div>
+                        
+                        <div class="relative bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-6 shadow-2xl">
+                            <div class="flex items-center gap-4">
+                                <div class="w-16 h-16 rounded-2xl bg-slate-800 border border-slate-700 flex items-center justify-center text-blue-400 text-2xl font-bold shadow-inner">
+                                    <i class="fa-solid fa-user-tie"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold text-white">Muhamad Yusef</h3>
+                                    <p class="text-xs text-blue-400 font-medium"><i class="fa-solid fa-location-dot mr-1"></i> Garut, Jawa Barat</p>
+                                    <span class="mt-1 inline-block text-[11px] px-2.5 py-0.5 rounded bg-slate-800 text-slate-300">Lulusan OTKP 2026</span>
+                                </div>
+                            </div>
+
+                            <div class="space-y-3 pt-2 text-xs sm:text-sm text-slate-300">
+                                <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-950/60 border border-slate-800/60">
+                                    <i class="fa-solid fa-envelope text-blue-400 w-5 text-center"></i>
+                                    <span class="truncate">muhamadyusef460@gmail.com</span>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-950/60 border border-slate-800/60">
+                                    <i class="fa-solid fa-phone text-blue-400 w-5 text-center"></i>
+                                    <span>+62 831-2123-8261</span>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 rounded-xl bg-slate-950/60 border border-slate-800/60">
+                                    <i class="fa-solid fa-graduation-cap text-blue-400 w-5 text-center"></i>
+                                    <span>SMK Muhammadiyah Kadungora</span>
+                                </div>
+                            </div>
+
+                            <div class="p-4 rounded-xl bg-gradient-to-br from-blue-950/50 to-slate-900 border border-blue-900/40">
+                                <p class="text-xs text-slate-300 italic">
+                                    "Disiplin tinggi, komunikatif, dan terbiasa mengelola kearsipan serta operasional kantor secara efisien."
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="py-20 bg-slate-900/50 border-y border-slate-800/60 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-blue-400">Profil Singkat</h2>
+                <p class="text-3xl sm:text-4xl font-bold text-white">Tentang Saya</p>
+                <div class="w-12 h-1 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <!-- Bio Text -->
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl flex flex-col justify-between space-y-4">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-blue-600/10 border border-blue-500/20 flex items-center justify-center text-blue-400 text-xl">
+                            <i class="fa-solid fa-address-card"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Siapa Saya?</h3>
+                        <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                            Saya adalah lulusan SMK Otomatisasi dan Tata Kelola Perkantoran (OTKP) yang memiliki ketelitian, disiplin tinggi, serta keahlian administrasi yang solid.
+                        </p>
+                        <p class="text-slate-300 leading-relaxed text-sm sm:text-base">
+                            Memiliki pengalaman praktis lewat Praktik Kerja Lapangan (PKL) di instansi pemerintahan lokal dalam kearsipan dokumen, pelayanan tamu umum, serta penataan logistik. Dilengkapi juga dengan pengalaman kepemimpinan sebagai Bendahara Kelas dalam akuntabilitas keuangan harian.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-slate-800 flex items-center gap-2 text-xs text-slate-400">
+                        <i class="fa-solid fa-check-circle text-emerald-400"></i> Siap ditempatkan di posisi Administrasi, Resepsionis, & Customer Service.
+                    </div>
+                </div>
+
+                <!-- Education Card -->
+                <div class="bg-slate-900 border border-slate-800 p-8 rounded-2xl flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-600/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 text-xl">
+                            <i class="fa-solid fa-school"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Pendidikan Utama</h3>
+                        
+                        <div class="border-l-2 border-blue-600 pl-4 space-y-2 py-1">
+                            <div class="flex justify-between items-start">
+                                <h4 class="font-bold text-slate-100">SMK Muhammadiyah Kadungora</h4>
+                                <span class="text-xs px-2.5 py-1 rounded bg-blue-950 text-blue-300 border border-blue-800/50 font-medium">2023 - 2026</span>
+                            </div>
+                            <p class="text-sm text-blue-400 font-medium">Otomatisasi dan Tata Kelola Perkantoran (OTKP)</p>
+                            <p class="text-xs text-slate-400">Nilai Rata-rata Ujian: <span class="text-slate-200 font-semibold">80 / 85</span></p>
+                        </div>
+
+                        <div class="space-y-2 pt-2">
+                            <p class="text-xs font-semibold uppercase tracking-wider text-slate-400">Mata Pelajaran Relevan:</p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-slate-300">Administrasi Perkantoran</span>
+                                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-slate-300">OTK Humas & Korespondensi</span>
+                                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-slate-300">Kearsipan Systematikal</span>
+                                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-slate-300">OTK Keuangan</span>
+                                <span class="text-xs px-2.5 py-1 rounded-lg bg-slate-950 border border-slate-800 text-slate-300">Sarana & Prasarana</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-3.5 rounded-xl bg-slate-950/80 border border-slate-800 flex items-center justify-between">
+                        <span class="text-xs text-slate-300">Bahasa Utama</span>
+                        <span class="text-xs font-bold text-emerald-400"><i class="fa-solid fa-circle text-[8px] mr-1"></i> Bahasa Indonesia (Aktif / Fasih)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE & HIGHLIGHTS SECTION -->
+    <section id="experience" class="py-20 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <h2 class="text-xs font-bold uppercase tracking-widest text-blue-400">Rekam Jejak</h2>
+                <p class="text-3xl sm:text-4xl font-bold text-white">Pengalaman & Peran</p>
+                <p class="text-slate-400 text-sm">Pengalaman kerja nyata serta kepemimpinan operasional yang pernah saya jalani.</p>
+                <div class="w-12 h-1 bg-blue-600 mx-auto rounded-full"></div>
+            </div>
+
+            <!-- Grid Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Main Internship Experience -->
+                <div class="bg-slate-900/90 border border-slate-800 hover:border-blue-500/50 rounded-2xl p-6 sm:p-8 transition-all hover:shadow-xl hover:shadow-blue-900/10 flex flex-col justify-between group">
+                    <div class="space-y-5">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-blue-950 text-blue-400 border border-blue-800/50 inline-block mb-2">PKL / Magang</span>
+                                <h3 class="text-xl font-bold text-white group-hover:text-blue-400 transition-colors">Staf Administrasi & Resepsionis</h3>
+                                <p class="text-sm font-medium text-slate-300">Kantor Kecamatan Leles, Garut</p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-blue-600/10 border border-blue-500/20 flex-shrink-0 flex items-center justify-center text-blue-400 text-xl">
+                                <i class="fa-solid fa-building-columns"></i>
+                            </div>
+                        </div>
+
+                        <p class="text-xs text-slate-400"><i class="fa-regular fa-calendar-alt mr-1"></i> Juni 2025 – Agustus 2025</p>
+
+                        <ul class="space-y-3 text-xs sm:text-sm text-slate-300">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check text-blue-400 text-xs mt-1"></i>
+                                <span><strong>Pelayanan Tamu:</strong> Menyambut dan melayani puluhan tamu harian secara ramah dan profesional guna meningkatkan kualitas pelayanan publik.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-check
